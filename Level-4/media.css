@@ -1,0 +1,19 @@
+div {
+    height: 50px;
+    width: 50px;
+    background-color: goldenrod; /* default */
+}
+
+/* When viewport width is at least 50px */
+@media (min-width: 50px) {
+    div {
+        background-color: red;
+    }
+}
+
+/* When viewport width is at most 50px */
+@media (max-width: 50px) {
+    div {
+        background-color: blueviolet;
+    }
+}

@@ -1,0 +1,28 @@
+div{
+    height: 80px;
+    width: 100px;
+    background-color: rgb(241, 16, 151);
+    border-width: 2px;
+    border-color: black;
+    border-style: solid;
+    /* text-align: center; */
+    border-radius: 10%;
+    /* border-radius: 10px; */
+    /* padding: 4px 5px 8px 8px; */
+    padding: 25px;
+    margin: 25px;
+}
+h1{
+text-align: center;
+    border: 5px dashed black;
+}
+h2{
+    width: 210px;
+    height: 40px;
+    background-color: aqua;
+    border-width: 10px;
+    border-color: aquamarine;
+    border-style: dotted;
+    text-align: center;
+}
+

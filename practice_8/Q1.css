@@ -1,0 +1,18 @@
+.loader{
+    height: 200px;
+    width: 200px;
+    border-radius: 50%;
+    border: 20px solid rgb(241, 222, 12);
+    border-top: 20px solid rgb(4, 248, 195);
+    animation: spinAnimate 3s ease-in 0s infinite normal;
+    /* background-color: aqua; */
+} 
+
+@keyframes spinAnimate{
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}

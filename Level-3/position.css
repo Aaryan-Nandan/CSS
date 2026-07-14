@@ -1,0 +1,39 @@
+div{
+    height: 100px;
+    width: 100px;
+    background-color: aqua;
+    display: inline-block;
+    border: 2px solid black ;
+}
+#box1{
+    background-color: aqua;
+    background-size: cover;
+    background-image: url("cat_photo.jpg.jpg");
+    /* position: static; */
+}
+#box2{
+    background-color: brown;
+    /* position: relative; */
+    background-size: cover;
+    background-image: url("aaryan1.jpg.jpg");
+    /* top: 20px;
+    left: 20px;
+    z-index: 40; */
+}
+#box3{
+    background-color: blueviolet;
+    /* position: sticky;
+    top: 10px; */
+}
+#box4{
+    background-color: blue;
+    /* position: fixed;
+    top: left */
+
+    ;
+}
+body{
+    background-size: contain;
+    background-repeat:none;
+    background-image: url(aaryan1.jpg.jpg);
+}

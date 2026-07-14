@@ -1,0 +1,69 @@
+p{
+    text-align: left;
+}
+
+/* p{
+    text-align: right;
+} */
+
+h1{
+    text-align: center;
+}
+
+
+h3{
+    text-decoration:blueviolet wavy underline;
+    /* text-decoration:blueviolet dotted underline; */
+    /* text-decoration:blueviolet double underline; */
+}
+
+/* h1{
+    text-decoration: overline;
+} */
+
+/* h1{
+    text-decoration: line-through;
+} */
+
+a{
+    text-decoration: none;
+    /* it means remove underline from link   click here */
+}
+
+#h1{
+    font-weight: normal;
+}
+
+#h2{
+font-weight: bold;
+}
+
+#h3{
+font-weight: 600 ;
+}
+
+#one{
+    font-family: 'Gill Sans';
+    line-height: 3;
+    text-transform: capitalize;
+}
+#two{
+    font-family: cursive;
+    line-height: normal;
+    text-transform: lowercase;
+}
+
+/* pixcel */
+
+#h1{
+    font-size: 26px;
+
+}
+
+#h2{
+    font-size: 16px;
+}
+
+#h3{
+    font-size: 1px;
+}

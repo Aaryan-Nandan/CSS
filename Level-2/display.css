@@ -1,0 +1,28 @@
+div{
+    width: 100px;
+    height: 40px;
+    padding: 25px;
+    margin: 25px;
+    display: inline;
+}
+#a1{
+background-color: rgb(255, 119, 0);
+}
+#a2{
+background-color: rgb(241, 242, 246);
+color: blue;
+
+/* display: none; */
+/* remove space a2 and take space by a3  but not store space */
+
+/* visibility: hidden;  */
+/* hide space a2 and  not take space by a3  but  store space only invisible  */
+}
+#a3{
+background-color: green;
+/* color: rgba(255,0,0,0.1); */
+ /* it dim the lighting-color */
+
+color: rgba(255,0,0,1);
+/* it brithght(alpha) the lighting-color */
+}

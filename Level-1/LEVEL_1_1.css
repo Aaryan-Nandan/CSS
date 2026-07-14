@@ -1,0 +1,32 @@
+/* FOREGROUND COLOR SET */
+
+h2{
+    color:rgb(75, 245, 8);
+}
+p{
+    color:rgb(93, 0, 255);
+}
+button{
+    color:rgb(42, 89, 165);
+}
+a{
+    color:rgb(226, 43, 180);
+}
+
+/* BACKGROUND COLOR SET */
+
+body{
+    /* background-color:rgb(255,255,0);
+}
+button{
+    background-color: rgb(42, 63, 108); */
+
+                   /* OR */
+    background-color: #E8DFCA;               
+}
+
+/* ADD BOTH FORWARD AND BACKWARD COLOR AT SAME TIME */
+button{
+    color:rgb(143, 70, 50);
+    background-color: yellowgreen;
+}

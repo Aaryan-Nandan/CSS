@@ -1,0 +1,10 @@
+div{
+    height: 200px;
+    width: 200px;
+    background-position: right;
+    background-size: cover;
+    background-image: url("aaryan2.jpg");
+    /* position: fixed; */
+    padding-right: 100px;
+    z-index: 0;
+}
